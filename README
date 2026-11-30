@@ -1,0 +1,15 @@
+MEJO 570 – Campaign Finance Analysis
+
+Project Overview
+
+This repository contains data analysis conducted for MEJO 570: Data Journalism at the University of North Carolina at Chapel Hill.
+
+Methodology
+
+Google Colab and Python were used to clean, filter, aggregate, and analyze campaign finance data. Flourish was used to create visualizations of the findings.
+
+Repository Contents
+
+README.md: Project overview and methodology.
+
+Google Colab notebook: Python code used for data cleaning, analysis, and visualization preparation.
